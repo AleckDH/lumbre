@@ -1,0 +1,8 @@
+# Notas internas y configuración de este equipo
+CLAUDE.md
+HANDOFF.md
+.claude/
+# Copias de seguridad con progreso personal
+lumbre*.json
+*.ics
+__pycache__/

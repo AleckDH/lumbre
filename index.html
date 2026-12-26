@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lumbre</title>
+<meta name="description" content="Un RPG tranquilo para cuidarte y moverte: misiones diarias, un claro del bosque que crece y compañía que te anima. Gratis y sin anuncios.">
+<meta name="theme-color" content="#0d2727">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./iconos/192.png">
+<link rel="apple-touch-icon" href="./iconos/180.png">
+<link rel="stylesheet" href="./estilo.css">
+</head>
+<body>
+<div id="mundo">
+  <div id="cuadro"></div>
+  <button id="tocar" aria-label="Saludar a tu compañía"></button>
+  <div id="hud"><div class="nivel" id="nivel"></div><p id="globo" aria-live="polite"></p></div>
+</div>
+<main id="vista"></main>
+<nav id="nav" aria-label="Secciones"></nav>
+<div id="bienvenida" hidden></div>
+<div id="rutina" hidden></div>
+<dialog id="editor"></dialog>
+<dialog id="subida"></dialog>
+<div id="aviso" role="status" hidden></div>
+<noscript>Lumbre necesita JavaScript para funcionar.</noscript>
+<script src="./datos.js"></script>
+<script src="./logica.js"></script>
+<script src="./dibujo.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>
